@@ -7,10 +7,10 @@
 Summary:	VP8/9 Video Codec SDK (old version)
 Name:		libvpx9
 Version:	1.15.0
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Libraries
-Url:		https://www.webmproject.org/tools/vp8-sdk/
+Url:		https://www.webmproject.org/
 Source0:	https://github.com/webmproject/libvpx/archive/v%{version}/libvpx-%{version}.tar.gz
 %ifarch %{ix86} %{x86_64}
 # (Configure script uses `which` to locate yasm and nasm, so
